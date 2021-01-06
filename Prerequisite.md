@@ -4,9 +4,9 @@ If you want to add any additional packages in the docker images, we also provide
 
 ## Contents
 * [System level dependencies](https://github.com/coolcat647/active-walker/wiki/Prerequisite#System-level-dependencies)
-* [Option I. Install the dependencies directly](https://github.com/coolcat647/active-walker/wiki/Prerequisite#pc--nvidia-embedded-board)
-* [Option II. Use pre-built docker image](https://github.com/coolcat647/active-walker/wiki/Prerequisite#Docker)
-* [Option III. Build the docker image from local](https://github.com/coolcat647/active-walker/wiki/Prerequisite#Docker)
+* [Option I. Install the dependencies directly](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-i-install-the-dependencies-directly)
+* [Option II. Use pre-built docker image](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-ii-use-pre-built-docker-image)
+* [Option III. Build the docker image from local](https://github.com/coolcat647/active-walker/wiki/Prerequisite#option-iii-build-the-docker-image-from-local)
 ---
 
 ## System level dependencies
@@ -73,7 +73,6 @@ docker pull coolcat647/walker-docker:cuda10.0
 # In the project root
 source docker_run.sh [cuda10 | same]  # arg: cuda10 --> launch a new container
                                       # arg: same   --> enter the same container
-
 ---------------- Launching the docker container -----------------
 # In the catkin_ws/
 source compile_py36.sh   # (takes ~10 mins)
@@ -88,7 +87,6 @@ source docker_build.sh
 # In the project root
 source docker_run.sh [cuda10 | same]  # arg: cuda10 --> launch a new container
                                       # arg: same   --> enter the same container
-
 ---------------- Launching the docker container -----------------
 # In the catkin_ws/
 source compile_py36.sh   # (takes ~10 mins)
